@@ -25,6 +25,7 @@ Tabla:
 2. Montaje en cisco de la topología 
 
 Solicitada: 
+
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/2b4c67c2-35a1-4e34-b214-66a6eba6e338)
 
 Construida: 
