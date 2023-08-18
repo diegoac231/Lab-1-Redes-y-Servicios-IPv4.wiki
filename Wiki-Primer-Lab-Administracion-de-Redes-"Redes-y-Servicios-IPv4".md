@@ -80,6 +80,7 @@ Configuración inicial
 
 Desarrollo:
 Luis Ángel Bernal Pérez: Configuración basica switches y routers
+
 Camilo Andres Tarazona Viana: 
 
 
