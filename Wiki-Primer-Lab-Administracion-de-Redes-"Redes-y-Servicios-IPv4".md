@@ -43,7 +43,9 @@ Para la configuración tuvimos en cuenta la configuración basica proveída por 
 
 
 3. Configuración de los servicios de red
-Para realizar la configuración, segun los requerimientos tenia que pasar
+Para realizar la configuración, segun los requerimientos tocaba tener en cuenta:
+* Acceso externo a través del protocolo HTTPs(puerto 443)
+* Acceso invitados a través del protocolo HTTP(puerto 80)
 
 4. 
 
