@@ -8,3 +8,4 @@ Y se configuro el dns y https para el acceso de la pagina denominada por nuestra
 ### Retos presentados
 configuración de los routers isp y enlaces.
 
+### Conclusiones
