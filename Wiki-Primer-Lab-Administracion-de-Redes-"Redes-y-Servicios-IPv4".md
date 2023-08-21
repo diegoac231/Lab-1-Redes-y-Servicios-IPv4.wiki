@@ -242,6 +242,7 @@ Dado a nuestras iniciales el nombre de la pagina a la que tendriamos que dar acc
 
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/89d0b6b2-f551-4dba-804e-628fb9902960)
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/6d6a8f67-f35a-4982-b63e-b57c86e5fbf0)
+![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/21e2032d-ba49-4b99-9ec1-e323a3f0e40d)
 
 
 4. Comprobación paquetes entre vlans
