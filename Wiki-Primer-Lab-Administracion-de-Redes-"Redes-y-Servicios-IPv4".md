@@ -56,7 +56,7 @@ Para la configuración tuvimos en cuenta la configuración basica proveída por 
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/8e44a7ec-305e-448c-93b4-801f05610733)
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/6efd4b7d-3a97-47cd-bb5b-d9c74ad7769e)
 
-Esto fue realizado con los siguientes comandos. Adicionalmente de las configuraciones basicas se realizo la configuración de las distintas vlans.
+Esto fue realizado con los siguientes comandos. Adicionalmente de las configuraciones basicas se realizo la configuración de las distintas vlans y ACL.
 
 **Para el router bogota:** 
 * Router#enable
