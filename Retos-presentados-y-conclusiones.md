@@ -5,7 +5,9 @@ Continuamos con la separación de vlan en cada red, y se configuro el trunk para
 Ahora para la pagina solicitada y el acceso controlado. En routers se realizo el ACL con el fin de permitir y denegar el trafico como fue solicitado.
 Y se configuro el dns y https para el acceso de la pagina denominada por nuestras iniciales "acd.net"
 
-### Retos presentados
-configuración de los routers isp y enlaces.
+### Retos presentados y conclusiones
+Tras la elaboración de esta práctica, nos pudimos dar cuenta de algunas situaciones muy interesantes. Algunas de las más sobresalientes fue la comunicación serial de la topología individual de internet, si bien mediante nuestro Excel de Subneteo tenemos bien delimitadas nuestras direcciones y tenemos bien considerado nuestros espacios reservados para cada una de las ip’s, algunas de las cosas que suceden al momento de la practica es que en muchos momentos se presento un mensaje de sobreescritura con respecto a otra red adyacente, por lo mismo se tuvieron que estar probando muchas veces una ip no tan cercana.
+Por otro lado, aunque se intentó el enrutamiento dinámico EIGRP (el cual, hablando de programación, solamente consiste en la identificación de los vecinos de los routers y escoge mediante el vector distancia la mejor opción para mandar un mensaje o ingresar a nuestro sitio web), no se logró este reto.
+Aunado a ello, una de las situaciones mas complicadas que tuvimos en la elaboración de esta práctica fue la configuración DHCP, esta cuenta con una serie de ventajas grandes, ya que viéndolo como cliente, no estaría pidiendo constantemente que se le asigne la misma ip, sin embargo, para su elaboración, se tienen que tener bien definidas las vlans, designarle la primer ip utilizable y su mascara de red, aparentemente fácil, sin embargo la verdadera batalla empieza cuando se tiene que repetir esto con cada uno de los switches y se tienen que configurar algunas conexiones ethernet en configuración trunk, esto con el fin de que se delimite que esa es una ruta predeterminada para hacer paso a nuestro sitio web.
+Finalmente, una de las situaciones que pensé que sería más elaborada y compleja fue la del dominio, inicialmente carecía de una idea de lo representaba una DNS, pero conforme se fue desarrollando la práctica, nos pudimos dar cuenta que era sumamente sencillo, ya que solamente era mediante la interfaz grafica asignar el nombre y la ip (la cual siempre fue la primera del DMZ).
 
-### Conclusiones
