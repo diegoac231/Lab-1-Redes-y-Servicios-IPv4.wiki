@@ -237,17 +237,18 @@ Para realizar la configuración de este, adicionalmente de la configuración tra
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/e7bebf7a-2c25-4f0d-b26d-865054f6e331)
 
 ## 3. Configuración de los servicios de red
-Para realizar la configuración, segun los requerimientos tocaba tener en cuenta:
 
-Dado a nuestras iniciales el nombre de la pagina a la que tendriamos que dar acceso es acd.com
+Dado a nuestras iniciales el nombre de la pagina a la que tendriamos que dar acceso es acd.net
 
-![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/d79da896-fd03-42ac-8c95-309daeb666bc)
+![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/89d0b6b2-f551-4dba-804e-628fb9902960)
+![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/6d6a8f67-f35a-4982-b63e-b57c86e5fbf0)
+
 
 4. Comprobación paquetes entre vlans
 
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/134d51e9-9ea2-4d56-b09b-af63e552164d)
 ![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/419a8431-978a-49af-91c6-605da5450112)
-
+![image](https://github.com/diegoac231/Lab-1-Redes-y-Servicios-IPv4/assets/125577841/ab460036-2926-46d0-8f30-e1bea84ff1d6)
 
 # Actas de Reunión 
 
